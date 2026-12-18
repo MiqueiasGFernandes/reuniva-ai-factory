@@ -10,7 +10,8 @@ USE SUBAGENTES NATIVOS DO CODEX PARA SUBTAREFAS PARALELAS E INDEPENDENTES QUANDO
 Este repositório é o harness de inteligência compartilhada do Reuniva. Consulte o [índice de produto e engenharia](docs/indice-reuniva.md) para conhecer a visão do produto, as referências canônicas, os repositórios responsáveis e os fluxos de entrega.
 
 - Leia a [Constituição](.specify/memory/constitution.md), o [PRD do piloto da secretaria](docs/prd-piloto-secretaria.md) e as referências técnicas pertinentes conforme o escopo.
-- Para trabalho na API, identifique o checkout de `../reuniva-api` ou a worktree da Issue e consulte suas instruções, especificações e critérios de aceite. Execute os comandos no repositório responsável.
+- Consulte o [repositories.yml](repositories.yml) para identificar os repositórios do projeto, seus caminhos locais e responsabilidades. Clone os repositórios de trabalho no diretório `./worktrees/`, usando os caminhos definidos nessa configuração, relativos à raiz deste harness.
+- Para trabalho na API, identifique o checkout configurado em `repositories.yml` (`./worktrees/reuniva-api`) ou a worktree da Issue e consulte suas instruções, especificações e critérios de aceite. Execute os comandos no repositório responsável.
 - Para descoberta de produto, consulte `$pm-skills-navigator`. Para entrega de uma Issue da API de ponta a ponta, use `$feature-harness`. Execute as skills `$speckit-*` no checkout da API para trabalhar em suas specs e scripts. As revisões da Constituição têm fonte canônica neste harness.
 - Ao delegar revisão técnica da API, inclua o [guia de revisão do Reuniva](docs/revisao-reuniva.md) no contexto dos especialistas pertinentes.
 - As referências e skills do Reuniva complementam os fluxos do OMX. A Constituição rege as decisões de produto e engenharia, e as regras do OMX abaixo regem a orquestração, os modos de execução, os agentes e seus estados.

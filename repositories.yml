@@ -1,0 +1,12 @@
+project: Reuniva
+
+repositories:
+  - name: reuniva-api
+    github_url: https://github.com/MiqueiasGFernandes/reuniva-api
+    path: ./worktrees/reuniva-api
+    role: backend
+    responsibilities:
+      - Business rules
+      - REST API
+      - Authentication
+      - Database

@@ -19,9 +19,9 @@ O Reuniva é um SaaS multi-tenant de gestão eclesiástica. A iniciativa de prod
 | Repositório | Responsabilidade |
 | --- | --- |
 | `reuniva-ai-factory` | Contexto compartilhado, princípios de produto e tecnologia, biblioteca de skills, orquestração e revisão. |
-| [reuniva-api](../../reuniva-api/) | Código, especificações e ADRs vinculados às funcionalidades da API, modelos, contratos, migrations, ambientes, CI e procedimentos de execução. |
+| [reuniva-api](../worktrees/reuniva-api/) | Código, especificações e ADRs vinculados às funcionalidades da API, modelos, contratos, migrations, ambientes, CI e procedimentos de execução. |
 
-O caminho padrão para a API é `../reuniva-api`, relativo à raiz deste repositório. Quando houver worktree de uma Issue, execute os comandos de desenvolvimento naquela worktree e confira a branch, o estado Git e as instruções locais. Os repositórios têm históricos Git independentes.
+Clone os repositórios de trabalho em `./worktrees/`, conforme a configuração em [repositories.yml](../repositories.yml). O caminho padrão para a API é `./worktrees/reuniva-api`, relativo à raiz deste repositório. Quando houver worktree de uma Issue, execute os comandos de desenvolvimento naquela worktree e confira a branch, o estado Git e as instruções locais. Os repositórios têm históricos Git independentes.
 
 A Constituição, o PRD, a pesquisa e os padrões de engenharia têm fonte canônica neste harness. O mapa de domínio é uma síntese para consulta e acompanha as specs e ADRs da API. A API mantém cópias compatíveis com o Spec Kit e com o uso independente do repositório. Ao evoluir essas referências, altere a fonte no harness, confira a diferença e sincronize as cópias com o procedimento abaixo. Desvios devem ser reconciliados antes de substituir uma cópia que contenha decisões novas.
 
@@ -40,16 +40,16 @@ python3 scripts/sync_shared_knowledge.py --apply
 python3 scripts/sync_shared_knowledge.py
 ```
 
-A opção `--apply` sobrescreve os quatro documentos espelhados no checkout irmão da API. Revise as alterações nos dois repositórios antes de integrá-las em seus respectivos históricos Git.
+A opção `--apply` sobrescreve os quatro documentos espelhados no checkout da API em `worktrees/reuniva-api`. Revise as alterações nos dois repositórios antes de integrá-las em seus respectivos históricos Git.
 
 ## Entender o trabalho da API
 
 Consulte estes arquivos no checkout efetivamente selecionado para a tarefa:
 
-- [Índice local dos agentes da API](../../reuniva-api/AGENTS.md) e [orientações para agentes](../../reuniva-api/docs/orientacoes-agentes.md).
-- [Desenvolvimento e validação](../../reuniva-api/docs/desenvolvimento.md), com os comandos, o fluxo de Issues e as prioridades.
-- [Guia do harness E2E](../../reuniva-api/docs/guia-harness.md), com jornadas, evidências e pendências de validação.
-- [Especificações da API](../../reuniva-api/specs/), com requisitos, planos, tarefas, contratos e ADRs. Os diretórios 001 a 009 descrevem organização, primeiro administrador, autenticação, logout, acesso ao rol, vínculos, revogação, criação de conta e recuperação. O diretório 010 descreve o ciclo de desenvolvimento e operação.
+- [Índice local dos agentes da API](../worktrees/reuniva-api/AGENTS.md) e [orientações para agentes](../worktrees/reuniva-api/docs/orientacoes-agentes.md).
+- [Desenvolvimento e validação](../worktrees/reuniva-api/docs/desenvolvimento.md), com os comandos, o fluxo de Issues e as prioridades.
+- [Guia do harness E2E](../worktrees/reuniva-api/docs/guia-harness.md), com jornadas, evidências e pendências de validação.
+- [Especificações da API](../worktrees/reuniva-api/specs/), com requisitos, planos, tarefas, contratos e ADRs. Os diretórios 001 a 009 descrevem organização, primeiro administrador, autenticação, logout, acesso ao rol, vínculos, revogação, criação de conta e recuperação. O diretório 010 descreve o ciclo de desenvolvimento e operação.
 - `package.json`, `.nvmrc`, `docker-compose.yml`, `.github/workflows/merge-gate.yml` e código e testes pertinentes para confirmar a implementação e os comandos vigentes.
 
 Para questões de estado atual, confira a Issue, seus critérios, comentários e dependências, a revisão Git e o comportamento implementado. As Issues do GitHub são a fonte da verdade do backlog. A documentação histórica e o README podem estar desatualizados em relação à implementação. Qualquer decisão ainda não aprovada deve ser tratada como proposta.

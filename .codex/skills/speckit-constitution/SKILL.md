@@ -73,7 +73,7 @@ and commands read the constitution at runtime and are not modified here.
 
 ## Outline
 
-**Integração Reuniva:** quando esta skill for executada pelo harness, use a Constituição canônica em `.specify/memory/constitution.md` neste repositório como entrada e destino da edição. Execute o resolvedor de templates e consulte os hooks do Spec Kit no checkout correspondente em `../reuniva-api`. Preserve a governança existente e o status de ratificação. Após revisar a alteração canônica, use o procedimento de sincronização documentado em `docs/indice-reuniva.md` para atualizar a cópia da API. As instruções de caminho abaixo se referem ao checkout do Spec Kit para templates e hooks, e à fonte canônica para leitura e escrita da Constituição.
+**Integração Reuniva:** quando esta skill for executada pelo harness, use a Constituição canônica em `.specify/memory/constitution.md` neste repositório como entrada e destino da edição. Execute o resolvedor de templates e consulte os hooks do Spec Kit no checkout correspondente em `./worktrees/reuniva-api`. Preserve a governança existente e o status de ratificação. Após revisar a alteração canônica, use o procedimento de sincronização documentado em `docs/indice-reuniva.md` para atualizar a cópia da API. As instruções de caminho abaixo se referem ao checkout do Spec Kit para templates e hooks, e à fonte canônica para leitura e escrita da Constituição.
 
 You are updating the project constitution at `.specify/memory/constitution.md`. The active
 constitution scaffold is resolved at command time from `constitution-template` through the Spec Kit

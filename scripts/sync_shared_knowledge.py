@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verifica ou sincroniza o conhecimento canônico do Reuniva com ../reuniva-api."""
+"""Verifica ou sincroniza o conhecimento canônico do Reuniva com ./worktrees/reuniva-api."""
 
 from pathlib import Path
 import argparse
@@ -7,7 +7,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
-TARGET = ROOT.parent / "reuniva-api"
+TARGET = ROOT / "worktrees" / "reuniva-api"
 SHARED_FILES = (
     Path("docs/prd-piloto-secretaria.md"),
     Path("docs/pesquisa-primeiras-funcionalidades.md"),
@@ -18,7 +18,7 @@ SHARED_FILES = (
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--apply", action="store_true", help="sobrescrever as cópias canônicas em ../reuniva-api")
+    parser.add_argument("--apply", action="store_true", help="sobrescrever as cópias canônicas em ./worktrees/reuniva-api")
     args = parser.parse_args()
 
     if not TARGET.is_dir() or not (TARGET / ".git").exists():
