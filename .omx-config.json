@@ -1,0 +1,14 @@
+{
+  "agentModels": {
+    "planner": "gpt-6.2-sol",
+    "architect": "gpt-6.2-sol",
+    "executor": "gpt-6.2-sol",
+    "explore": "gpt-6-luna"
+  },
+  "agentReasoning": {
+    "planner": "high",
+    "architect": "high",
+    "executor": "medium",
+    "explore": "low"
+  }
+}
