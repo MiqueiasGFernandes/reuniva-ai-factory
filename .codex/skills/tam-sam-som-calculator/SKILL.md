@@ -18,7 +18,7 @@ estimated_time: "20-40 min"
 
 
 ## Purpose
-Guide product managers through calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM) for a product idea by asking adaptive, contextually relevant questions. Use this to build defensible market size estimates backed by real-world citations, economic projections, and population data—essential for pitching to investors, securing budget, or validating product-market fit.
+Calculate TAM, SAM, and SOM with explicit assumptions, methods, and caveats. Use when sizing a market for a product idea, business case, or executive review.
 
 This is not a back-of-napkin guess—it's a structured, citation-backed analysis that withstands scrutiny.
 
@@ -27,7 +27,7 @@ This is not a back-of-napkin guess—it's a structured, citation-backed analysis
 **Works best with:** The product or idea being sized, and any market constraints you already know (geography, vertical, customer type).
 **Also useful:** Pricing assumptions, comparable companies, and the audience for the numbers (investors, execs, business case).
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The calculator opens by asking what you're sizing and for whom, then works through method and assumptions.
 
@@ -87,14 +87,6 @@ The three-tier market sizing model:
 Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
-
-It defines:
-- session heads-up + entry mode (Guided, Context dump, Best guess)
-- one-question turns with plain-language prompts
-- progress labels (for example, Context Qx/8 and Scoring Qx/5)
-- interruption handling and pause/resume behavior
-- numbered recommendations at decision points
-- quick-select numbered response options for regular questions (include `Other (specify)` when useful)
 
 This file defines the domain-specific assessment content. If there is a conflict, follow this file's domain logic.
 

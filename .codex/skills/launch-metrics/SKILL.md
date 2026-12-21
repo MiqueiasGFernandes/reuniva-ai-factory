@@ -47,9 +47,7 @@ revenue.
 launch results, what systems hold your data (CRM, billing, support tool, warranty or product
 analytics), and who reviews results.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks what launched, how long a sale takes, and
 what outcome the launch must produce, then proposes a metric set with every number left as a

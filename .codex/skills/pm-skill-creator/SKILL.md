@@ -19,7 +19,7 @@ estimated_time: "10-15 min"
 
 ## Purpose
 
-Walk through the full skill design process interactively — from raw idea or content to a structured, repo-compliant SKILL.md draft. Asks adaptive questions to determine skill type, scope, structure, and content, then generates a ready-to-validate draft.
+Design a new PM skill through guided conversation. Use when you have raw content or an idea and want to shape it into a compliant skill.
 
 This skill is the conversational complement to `skill-authoring-workflow`. That skill defines the process and validation gates. This one sits with you and figures out what to build before you build it.
 
@@ -74,13 +74,8 @@ Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default 
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
-It defines:
-- Session heads-up + entry mode (Guided, Context dump, Best guess)
-- One-question turns with plain-language prompts
+Local progress labels:
 - Progress labels (e.g., Context Q1/5)
-- Interruption handling and pause/resume behavior
-- Numbered recommendations at decision points
-- Quick-select numbered response options (include `Other (specify)` when useful)
 
 This file defines the domain-specific content. If there is a conflict, follow this file's domain logic.
 
@@ -241,42 +236,7 @@ Want me to adjust anything, or are you ready to validate?"
 
 ## Examples
 
-### Example: Framework → Component Skill
-
-**Q1:** "1 — A framework. It's a 2x2 matrix for evaluating build-vs-buy decisions."
-**Q2:** "1 — Yes, component."
-**Q3:** "Name: `build-vs-buy-matrix`. Description: 'Evaluate build-vs-buy decisions using a 2x2 matrix of strategic value and implementation complexity. Use when choosing between building internally and buying a solution.'"
-**Q4:** "The axes are strategic differentiation (low/high) and implementation complexity (low/high). Four quadrants: Buy (low/low), Partner (low/high), Build (high/low), Invest (high/high). Quality criteria: each quadrant has a clear decision rule and one example."
-**Q5:** "Biggest mistake: treating it as a one-time decision. Consequence: you build something, market shifts, and you're stuck maintaining undifferentiated tech. Fix: revisit quarterly."
-
-**Output:** Complete component skill with template, filled example, and the quarterly-review pitfall.
-
----
-
-### Example: Advisory Topic → Interactive Skill
-
-**Q1:** "4 — Coaching topic. Helping PMs navigate their first pricing conversation with leadership."
-**Q2:** "1 — Yes, interactive."
-**Q3:** "Name: `pricing-conversation-advisor`. Description: 'Prepare for your first pricing conversation with leadership. Use when presenting pricing changes or new monetization to executives.'"
-**Q4:** "Opening question: What's the pricing change? Branches: new product pricing, price increase on existing, freemium-to-paid conversion, usage-based transition. Recommendations: data to bring, objection handling, framing strategies."
-**Q5:** "Failure mode: 'Leading with the Number.' Consequence: executives fixate on the price point instead of the strategy. Fix: always lead with the business case and customer impact before revealing the number."
-
-**Output:** Complete interactive skill with 3-question flow, 4 branches, and enumerated recommendations per branch.
-
----
-
-### Anti-Pattern: Scope Creep
-
-**Q1:** "I want a skill that covers all of product strategy — vision, roadmaps, OKRs, prioritization, stakeholder alignment, and metrics."
-
-**Agent response:** "That's 4-6 separate skills, not one. Let's pick the one that matters most right now and build that. Which piece is most urgent?
-
-1. Vision → component skill
-2. Roadmap planning → workflow skill (already exists: `roadmap-planning`)
-3. Prioritization → interactive skill (already exists: `prioritization-advisor`)
-4. Something else
-
-Start with one. We can build the others after."
+Consult [worked examples](examples/inline-examples.md) when a concrete scenario or sample output is useful. It includes Example: Framework → Component Skill; Example: Advisory Topic → Interactive Skill; Anti-Pattern: Scope Creep.
 
 ## Common Pitfalls
 

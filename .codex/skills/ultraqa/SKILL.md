@@ -6,7 +6,7 @@ description: "[OMX] Adversarial dynamic e2e QA workflow - generate hostile scena
 # UltraQA Task Card
 
 Use this explicit opt-in when a runnable behavior needs adversarial dynamic end-to-end
-QA. Shared operating invariants live in `templates/AGENTS.md`; this card defines the
+QA. Shared operating invariants live in [AGENTS.md](../../../AGENTS.md); this card defines the
 QA matrix, evidence contract, and bounded cycling only.
 
 ## When to use and inputs

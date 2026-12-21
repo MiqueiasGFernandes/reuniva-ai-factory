@@ -19,7 +19,7 @@ estimated_time: "45-90 min"
 
 ## Purpose
 
-Create or update PM skills without chaos. This workflow turns rough notes, workshop content, or half-baked prompt dumps into compliant `skills/<skill-name>/SKILL.md` assets that actually pass validation and belong in this repo.
+Turn raw PM content into a compliant, publish-ready skill. Use when creating or updating a repo skill without breaking standards.
 
 Use it when you want to ship a new skill without "looks good to me" roulette.
 
@@ -67,14 +67,6 @@ A skill is done only when:
 When running this workflow as a guided conversation, use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the interaction protocol.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
-
-It defines:
-- session heads-up + entry mode (Guided, Context dump, Best guess)
-- one-question turns with plain-language prompts
-- progress labels (for example, Context Qx/8 and Scoring Qx/5)
-- interruption handling and pause/resume behavior
-- numbered recommendations at decision points
-- quick-select numbered response options for regular questions (include `Other (specify)` when useful)
 
 This file defines the workflow sequence and domain-specific outputs. If there is a conflict, follow this file's workflow logic.
 

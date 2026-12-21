@@ -1,6 +1,6 @@
 ---
 name: visual-ralph
-description: "[OMX] Visual Ralph orchestration for frontend UI from generated references, static references, or live URL targets, using $ultragoal with built-in visual verdict and pixel-diff evidence until the implementation matches and leaves a reproducible design system."
+description: "[OMX] Match frontend UI to generated, static or live URL references using $ultragoal, visual verdicts, pixel diffs and a reproducible design system."
 ---
 
 # Visual Ralph Skill
@@ -11,7 +11,7 @@ Use `$visual-ralph` for measured frontend implementation from an approved genera
 
 For URL cloning, this skill owns the migrated `$web-clone` use case; preserve URL, viewport, fidelity, and interaction notes here. Do not invoke standalone `$web-clone`.
 
-Shared operating, delegation, state, hook, team, cancellation, and verification invariants live in [`templates/AGENTS.md`](../../templates/AGENTS.md). Follow that source instead of duplicating its rules here.
+Shared operating, delegation, state, hook, team, cancellation, and verification invariants live in [AGENTS.md](../../../AGENTS.md). Follow that source instead of duplicating its rules here.
 
 ## Use when
 

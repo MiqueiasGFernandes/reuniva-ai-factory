@@ -42,7 +42,7 @@ Use this before stakeholder-mapping (which prioritizes) and before stakeholder-e
 **Works best with:** The initiative, product, or decision you're mapping stakeholders for.
 **Also useful:** Stakeholders already on your list (the skill's job is to find who's missing), org context, and affected communities.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks what the initiative is and who it touches, then runs the equity-aware sweep.
 

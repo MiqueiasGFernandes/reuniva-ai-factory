@@ -19,7 +19,7 @@ estimated_time: "45-90 min"
 
 
 ## Purpose
-Guide product managers through creating a customer journey map by asking adaptive questions about the actor (persona), scenario/goal, journey phases, actions/emotions, and opportunities for improvement. Use this to visualize the end-to-end customer experience, identify pain points, and create a shared mental model across teams—avoiding surface-level feature lists and ensuring discovery work focuses on real customer problems, not assumed solutions.
+Run a customer journey mapping workshop with adaptive questions and outputs. Use when you need to map stages, actions, emotions, pain points, and opportunities for a persona and scenario.
 
 This is not a feature roadmap—it's a discovery and alignment tool that uncovers where the experience breaks down and where improvements will have the greatest impact.
 
@@ -28,7 +28,7 @@ This is not a feature roadmap—it's a discovery and alignment tool that uncover
 **Works best with:** The persona (actor) and the scenario or goal to map.
 **Also useful:** Journey phases you already know, research artifacts, and where you suspect the experience breaks.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The workshop opens with the actor question (Q1) and proceeds one question at a time per the facilitation protocol.
 
@@ -92,14 +92,6 @@ Opportunities:     Opportunities:   Opportunities:  Opportunities:  Opportunitie
 Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
-
-It defines:
-- session heads-up + entry mode (Guided, Context dump, Best guess)
-- one-question turns with plain-language prompts
-- progress labels (for example, Context Qx/8 and Scoring Qx/5)
-- interruption handling and pause/resume behavior
-- numbered recommendations at decision points
-- quick-select numbered response options for regular questions (include `Other (specify)` when useful)
 
 This file defines the domain-specific assessment content. If there is a conflict, follow this file's domain logic.
 
@@ -393,78 +385,8 @@ After completing the flow, the agent outputs:
 
 ## Examples
 
-### Example 1: Good Journey Map (SaaS Onboarding)
+Consult [worked examples](examples/inline-examples.md) when a concrete scenario or sample output is useful. It includes Example 1: Good Journey Map (SaaS Onboarding); Example 2: Bad Journey Map (Too Generic).
 
-**Q1 Response:** "Primary persona — Small business owner"
-
-**Q2 Response:** "First-time use — New user onboarding, from discovery to activation"
-
-**Q3 - Phases Generated:**
-```
-Discover → Evaluate → Try → Activate → Use → Expand
-```
-
-**Q4 - Phase 3 (Try) Mapped:**
-
-```
-Actions:
-- Signs up via Google SSO
-- Receives welcome email
-- Logs in, sees empty dashboard
-- Clicks "Help" button, watches 5-min tutorial
-- Attempts to create first project, gets stuck on form
-
-Thoughts:
-- "This looks easy enough"
-- "Wait, what's a 'workspace' vs. 'project'?"
-- "Do I need to fill out all these fields?"
-
-Emotions:
-- Excited initially 😊
-- Confused by terminology 😕
-- Frustrated by unclear form 😞
-
-Pain Points:
-- No guided onboarding checklist
-- Terminology not explained (workspace vs. project)
-- Form has too many required fields upfront
-```
-
-**Q5 - Opportunities Identified:**
-1. Add onboarding checklist (HIGH — affects activation)
-2. Simplify terminology (MEDIUM — affects understanding)
-3. Reduce required form fields (MEDIUM — affects completion rate)
-
-**Why this works:**
-- Emotions + actions reveal pain points clearly
-- Opportunities tied to specific phases
-- Evidence from research (drop-off data, support tickets)
-
----
-
-### Example 2: Bad Journey Map (Too Generic)
-
-**Phase: "Use Product"**
-
-**Actions:**
-- Uses product
-- Does tasks
-
-**Thoughts:**
-- "This is good"
-
-**Emotions:**
-- Happy 😊
-
-**Why this fails:**
-- No specificity (what tasks? which features?)
-- No pain points identified (everything is "good")
-- Can't extract actionable opportunities
-
-**Fix:**
-- Get specific: "User creates invoice → sends to client → tracks payment status"
-- Include real customer quotes: "I wish I could bulk-send invoices"
-- Show emotional highs AND lows (not just happy)
 
 ---
 

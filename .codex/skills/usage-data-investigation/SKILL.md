@@ -46,9 +46,7 @@ analytics, an export, a dashboard screenshot, pasted numbers).
 **Also useful:** What the product does, how "active" or "activated" is defined today, the time
 range, known data problems (tracking gaps, a migration), and what decision this will inform.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks what you're trying to learn and what data
 exists, then helps you define the question, the metrics, and the cuts you'd want, and marks every

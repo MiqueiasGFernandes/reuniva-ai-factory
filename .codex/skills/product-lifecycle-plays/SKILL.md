@@ -39,9 +39,7 @@ flattening revenue, rising support costs, a competitor move, a strategy shift.
 **Also useful:** Revenue and margin trend, customer counts and concentration, support load, what
 else in the portfolio is adjacent, and how much investment appetite exists.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it
-covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** Bring the product name and a hunch. The stage diagnosis
 runs off the transition questions below, which are answerable from what a PM already knows without

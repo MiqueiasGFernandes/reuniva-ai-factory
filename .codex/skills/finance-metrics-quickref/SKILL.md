@@ -20,7 +20,7 @@ estimated_time: "5-10 min"
 
 ## Purpose
 
-Quick reference for any SaaS finance metric without deep teaching. Use this when you need a fast formula lookup, benchmark check, or decision framework reminder. For detailed explanations, calculations, and examples, see the related deep-dive skills.
+Look up SaaS finance metrics, formulas, and benchmarks fast. Use when you need a quick metric definition, formula, or benchmark during analysis.
 
 This is not a teaching tool—it's a cheat sheet optimized for speed. Scan, find, apply.
 
@@ -29,7 +29,7 @@ This is not a teaching tool—it's a cheat sheet optimized for speed. Scan, find
 **Works best with:** The metric you need — name it and get the formula, benchmark, and decision context.
 **Also useful:** Your numbers, if you want the formula applied on the spot.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** Ask for the metric family you're working in (revenue, retention, efficiency, capital) and scan from there.
 

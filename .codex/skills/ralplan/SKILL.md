@@ -41,7 +41,7 @@ $ralplan --interactive "task description"
 
 ## GPT-5.6 Guidance Alignment
 
-Use the shared workflow guidance pattern: outcome-first framing, concise visible updates for multi-step planning, local overrides for the active workflow branch, evidence-backed planning and validation expectations, explicit stop rules, right-sized implementation/PRD shape, and automatic continuation for safe reversible steps. Ask only for material, destructive, credentialed, external-production, or preference-dependent branches.
+Follow [AGENTS.md](../../../AGENTS.md) for shared workflow guidance, including right-sized plans and automatic continuation for safe, reversible steps.
 
 This skill runs its own consensus runtime; it does not delegate to a nonexistent Plan consensus mode:
 
@@ -66,19 +66,7 @@ The consensus workflow:
 4. **Critic** evaluates against quality criteria — run only after step 3 completes. Launch this as a subsequent role-specific `Critic` subagent with the full task statement, context snapshot, PRD/test-spec paths, and the completed Architect review; do not ask the Architect subagent to perform the Critic gate and do not substitute an unvalidated reviewer identity or a short improvised reviewer prompt. Critic must enforce principle-option consistency, fair alternatives, risk mitigation clarity, testable acceptance criteria, and concrete verification steps. In deliberate mode, Critic must reject missing/weak pre-mortem or expanded test plan.
    **Plan quality gates (after step 4):** Read `.omx-config.json` `qualityGates.ralplan` using `omx quality-gates list --stage ralplan --json`. After the Critic review completes, spawn each configured gate skill as a separate subagent with the current plan, task/context, and the **full final reports** of the Architect and Critic lanes. Pass those reports verbatim and in full (persisted artifact paths plus full contents when available), not a paraphrase or bullet summary; a short orientation summary may accompany them but must never replace the primary reports. On re-review, pass the new iteration's complete lane reports together with the prior gate findings. Gates supplement rather than replace those sequential reviewers. Apply an optional `model` only to that custom gate subagent; otherwise inherit the current model. Await results before progressing. **Gate lane reuse remains Leader discretion** unless whole-plan responsibility was explicitly assigned to that gate lane; do not infer responsibility from the configured gate name, model, or mere participation. Bounded gate assignments do not inherit the Planner continuity rule. Record each gate's skill, mode, verdict, summary, and evidence in the planning receipt (`ralplan_consensus_gate.qualityGateResults` stores the per-skill verdict and summary). **Gate verdicts:** `approve` completes normally; `reject` or `iterate` verdicts enter the revise loop (step 5) only for blocking gates. **Unavailable gates** (missing/unresolvable skill, missing or failed executor, invalid native-review evidence) are recorded as visible warnings but do not block progression—neither blocking nor advisory unavailable gates require re-review or handoff delay.
 
-   Example `.omx-config.json` configuration (install the referenced custom skills first):
-
-   ```json
-   {
-     "qualityGates": {
-       "ralplan": [
-         "design-audit",
-         { "skill": "security-audit", "mode": "blocking" },
-         { "skill": "compliance-check", "mode": "advisory", "model": "claude-opus" }
-       ]
-     }
-   }
-   ```
+   For an example `.omx-config.json`, see [quality-gate configuration](examples/quality-gates.md) when configuring gates.
 
 5. **Re-review loop** (max 5 iterations): Any non-`APPROVE` Architect verdict (`ITERATE` or `REJECT`), non-`APPROVE` Critic verdict (`ITERATE` or `REJECT`), or a blocking quality gate with `REJECT` or `ITERATE` verdict MUST run the same full closed loop:
    a. Collect Architect, Critic (if available), and quality-gate feedback
@@ -155,17 +143,13 @@ Do not hand off to execution modes until this intake is complete; if urgency for
 
 ## Routing boundary
 
-Ordinary scoped tasks stay in the direct execution lane described by `templates/AGENTS.md`.
+Ordinary scoped tasks stay in the direct execution lane described by [AGENTS.md](../../../AGENTS.md).
 Explicit workflow requests follow the keyword registry (`src/hooks/keyword-registry.ts`) and their owning skill contracts; this card does not define a second activation table.
 Once Ralplan is active, preserve the planning/execution and consensus handoff requirements above. A conversational “just do it” is not a substitute for the required review evidence.
 
 ## Scenario Examples
 
-**Good:** The user says `continue` after the workflow already has a clear next step. Continue the current branch of work instead of restarting or re-asking the same question.
-
-**Good:** The user changes only the output shape or downstream delivery step (for example `make a PR`). Preserve earlier non-conflicting workflow constraints and apply the update locally.
-
-**Bad:** The user says `continue`, and the workflow restarts discovery or stops before the missing verification/evidence is gathered.
+See [continuation and steering examples](examples/continuation.md) as needed.
 
 ## Quality Gates
 

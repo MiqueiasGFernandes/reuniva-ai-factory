@@ -44,9 +44,7 @@ a field in the tool.
 **Also useful:** The team's current definition of ready (if any), the acceptance criteria written
 so far, known dependencies, and how often items bounce mid-sprint.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks what the item is and what's unclear, and
 recommends the smallest refinement move. It sizes the effort to the item: a small fix gets one line

@@ -19,7 +19,7 @@ estimated_time: "10-15 min"
 
 ## Purpose
 
-Guide PMs and Directors through the specific challenges of the PM-to-Director transition using adaptive questions and targeted coaching. Diagnoses where you are in the journey and delivers practical, war-story-backed guidance calibrated to your situation — not generic leadership advice.
+Guide the PM-to-Director transition across preparing, interviewing, landing, and recalibrating. Use when leadership scope is changing and you need practical coaching.
 
 This is not a readiness checklist. It's a coaching conversation that names what's actually hard, why it's hard, and what to do about it.
 
@@ -28,7 +28,7 @@ This is not a readiness checklist. It's a coaching conversation that names what'
 **Works best with:** Where you are in the PM-to-Director journey: preparing for the jump, interviewing, newly landed, or recalibrating after a rough start.
 **Also useful:** Your org context (team size, who you'd report to) and the specific friction you're feeling.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The advisor opens by asking which of the four situations describes you, then branches.
 
@@ -63,13 +63,8 @@ Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default 
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
-It defines:
-- Session heads-up + entry mode (Guided, Context dump, Best guess)
-- One-question turns with plain-language prompts
+Local progress labels:
 - Progress labels (e.g., Context Q1/3)
-- Interruption handling and pause/resume behavior
-- Numbered recommendations at decision points
-- Quick-select numbered response options (include `Other (specify)` when useful)
 
 This file defines the domain-specific assessment content. If there is a conflict, follow this file's domain logic.
 

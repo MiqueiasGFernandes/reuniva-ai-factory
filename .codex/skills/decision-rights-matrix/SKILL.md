@@ -47,9 +47,7 @@ without goodwill as the only tool.
 **Also useful:** The org chart or teams involved, any existing forums (product review, steering
 committee), recent examples of a decision that went wrong, and who has senior sponsorship.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks which decisions hurt most and who is
 involved, drafts a matrix as a proposal, and marks every role assignment as something the people

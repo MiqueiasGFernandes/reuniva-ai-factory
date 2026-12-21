@@ -19,7 +19,7 @@ estimated_time: "20-30 min"
 
 ## Purpose
 
-Structure the first 90 days of a VP or CPO transition as a diagnostic process, not an execution sprint. The single most common failure in senior product leadership transitions is acting before understanding — changing structures, replacing people, or announcing strategy before building the evidence base that makes those decisions defensible.
+Plan a VP or CPO 30-60-90 day diagnostic onboarding path. Use when entering a new executive product role and avoiding premature change.
 
 This playbook runs in three phases: **Diagnose** (Month 1), **Validate** (Month 2), **Act with Evidence** (Month 3). Each phase builds on the last. Skipping phases doesn't accelerate results — it guarantees expensive reversals.
 
@@ -30,7 +30,7 @@ This is not a 100-day plan for impressing your new boss. It's a diagnostic proto
 **Works best with:** The role you're stepping into (VP or CPO) and basic company context — size, stage, how the product org is set up.
 **Also useful:** How far you are from Day 1 (offer stage, pre-start, week 3), known landmines, and what the CEO says success looks like.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The playbook opens by asking your start date and company context, then anchors you in the right phase.
 
@@ -195,37 +195,8 @@ By Month 3 you know who the key players are and what they need from product. Sta
 
 See `examples/sample.md` for a full 30-60-90 diagnostic walkthrough with concrete artifacts and decisions by month.
 
-### Good: Consultant Mindset Preventing a Costly Mistake
+Consult [worked examples](examples/inline-examples.md) when a concrete scenario or sample output is useful. It includes Good: Consultant Mindset Preventing a Costly Mistake; Bad: Acting Before Understanding; Good: Surfacing Unwritten Strategy.
 
-**Situation:** New CPO joins and immediately notices the team's longest-tenured PM is resistant, slow to deliver, and visibly unpopular with engineering.
-
-**Impulsive response:** Put her on a performance plan in Month 1.
-
-**Consultant response:** Keeps notes, asks questions. Discovers in Month 2 that she's the only person on the team who understands the legacy platform's architecture — and that a previous CPO already tried to push her out, creating the defensive behavior. She's strong but in the wrong role (PM scope requires stakeholder management she struggles with; technical architecture is where she adds irreplaceable value).
-
-**Outcome:** She's moved into a technical product owner role by Month 3. Engineering's delivery velocity improves. The CPO avoids destroying an irreplaceable relationship.
-
----
-
-### Bad: Acting Before Understanding
-
-**Situation:** New VP of Product hears in Week 2 that three PMs each have completely different formats for their roadmap documentation. She standardizes them in Week 3.
-
-**What she didn't know:** Each format exists because of specific requirements from different internal stakeholder groups. The "inconsistency" was a feature, not a bug.
-
-**Outcome:** Three sets of stakeholders lose the views they relied on. The VP spends Month 2 rebuilding goodwill she spent three weeks burning.
-
-**The diagnostic question she should have asked first:** "Why does each team use a different format? What would break if they were unified?"
-
----
-
-### Good: Surfacing Unwritten Strategy
-
-**Situation:** VP joins a company whose stated priority is "enterprise expansion." After 30 diagnostic conversations, he realizes the CEO has a specific enterprise customer in mind — a reference customer that would unlock a Series B — that has never been mentioned in any written strategy document.
-
-**How it surfaces:** He asks an indirect question in his Month 2 reality-check: "When you imagine what success looks like at the end of this year, what does the portfolio look like?" The CEO mentions the target customer by name.
-
-**Outcome:** The VP realigns two product teams' priorities around the capabilities that matter to that specific customer. Strategy becomes executable. Without surfacing the unwritten layer, he would have pursued a generic enterprise strategy that didn't move the actual needle.
 
 ---
 

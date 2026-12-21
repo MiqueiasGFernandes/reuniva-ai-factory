@@ -46,9 +46,7 @@ decision; the charter says what this role is for.
 **Also useful:** The job description, what the PM's manager expects, how peers (engineering, design,
 sales, support) describe the PM's job, and recent moments of friction.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks what the role is for and where it hurts,
 drafts the charter as a proposal, and marks every expectation as something the PM's manager and

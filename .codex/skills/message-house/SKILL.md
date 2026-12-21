@@ -44,9 +44,7 @@ one.
 proof you already hold (tests, references, measured results), your current messaging, and the
 channels you speak through.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks who the customer is and what they are
 trying to get done, drafts pillars as labeled hypotheses, and leaves every proof point as a

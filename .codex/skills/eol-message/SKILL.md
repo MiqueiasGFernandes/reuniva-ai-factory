@@ -40,9 +40,7 @@ gets a paragraph, a flagship retirement gets phased communications across months
 **Also useful:** The rationale, affected customer segments, migration or replacement path, support
 commitments, and any contract or regulatory language that constrains what you can say.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it
-covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks for the what/when/why and the landing
 place before drafting, then recommends a message size you can override. An EOL message without a

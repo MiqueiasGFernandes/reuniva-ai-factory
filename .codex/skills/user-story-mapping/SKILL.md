@@ -18,7 +18,7 @@ estimated_time: "30-60 min"
 
 
 ## Purpose
-Visualize the user journey by creating a hierarchical map that breaks down high-level activities into steps and tasks, organized left-to-right as a narrative flow. Use this to build shared understanding across product, design, and engineering, prioritize features based on user workflows, and identify gaps or opportunities in the user experience.
+Create a user story map that lays out activities, steps, tasks, and release slices. Use when planning a workflow, backlog, or MVP around the user journey.
 
 This is not a backlog—it's a strategic artifact that shows *how* users accomplish their goals, which then informs *what* to build.
 
@@ -27,7 +27,7 @@ This is not a backlog—it's a strategic artifact that shows *how* users accompl
 **Works best with:** The product or user workflow being mapped.
 **Also useful:** The primary user, the end-to-end narrative as you understand it, existing backlog items to place, and release goals.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks whose journey you're mapping and what they're trying to get done, then builds backbone → tasks → slices.
 

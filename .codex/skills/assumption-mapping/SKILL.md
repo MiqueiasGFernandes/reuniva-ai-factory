@@ -47,9 +47,7 @@ skills ([`pol-probe-advisor`](../pol-probe-advisor/SKILL.md),
 **Also useful:** The business case, the research you have, the customer and segment, and who must
 believe the plan for it to go ahead.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill opens by asking what the idea is and what has
 to be true for it to work, and builds the list from your answers. Assumptions it adds itself are

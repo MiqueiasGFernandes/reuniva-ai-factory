@@ -18,7 +18,7 @@ estimated_time: "15-20 min"
 
 ## Purpose
 
-Assess whether your product work is **"AI-first"** (using AI to automate existing tasks faster) or **"AI-shaped"** (fundamentally redesigning how product teams operate around AI capabilities). Use this to evaluate your readiness across **5 essential PM competencies for 2026**, identify gaps, and get concrete recommendations on which capability to build first.
+Assess whether your product work is AI-first or AI-shaped. Use when evaluating AI maturity and choosing the next team capability to build.
 
 **Key Distinction:** AI-first is cute (using Copilot to write PRDs faster). AI-shaped is survival (building a durable "reality layer" that both humans and AI trust, orchestrating AI workflows, compressing learning cycles).
 
@@ -29,7 +29,7 @@ This is not about AI tools—it's about **organizational redesign around AI as c
 **Works best with:** A description of how your team currently uses AI in its product work — even 'barely' is a valid answer.
 **Also useful:** Team size, product domain, and which of the 5 competencies you suspect is weakest.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The advisor opens by asking how AI currently shows up in your team's day-to-day product work.
 
@@ -179,14 +179,6 @@ Moving beyond efficiency to create **defensible competitive advantages**.
 Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
-
-It defines:
-- session heads-up + entry mode (Guided, Context dump, Best guess)
-- one-question turns with plain-language prompts
-- progress labels (for example, Context Qx/8 and Scoring Qx/5)
-- interruption handling and pause/resume behavior
-- numbered recommendations at decision points
-- quick-select numbered response options for regular questions (include `Other (specify)` when useful)
 
 This file defines the domain-specific assessment content. If there is a conflict, follow this file's domain logic.
 
@@ -794,81 +786,8 @@ Would you like me to create a progress tracker for your AI-shaped transformation
 
 ## Examples
 
-### Example 1: Early-Stage Startup (AI-First → Emerging)
+Consult [worked examples](examples/inline-examples.md) when a concrete scenario or sample output is useful. It includes Example 1: Early-Stage Startup (AI-First → Emerging); Example 2: Growth-Stage Company (Transitioning → AI-Shaped); Example 3: Enterprise Company (AI-First, Scattered Usage).
 
-**Context:**
-- Team: 2 PMs, 5 engineers
-- AI Usage: ChatGPT for writing PRDs, occasional Copilot usage
-- Goal: Move faster than larger competitors
-
-**Assessment Results:**
-- Context Design: Level 1 (no structured context)
-- Agent Orchestration: Level 1 (one-off prompts)
-- Outcome Acceleration: Level 1 (docs faster, but learning cycles unchanged)
-- Team-AI Facilitation: Level 2 (team uses AI, but no norms)
-- Strategic Differentiation: Level 1 (efficiency only)
-
-**Recommendation:** Focus on **Context Design** first.
-
-**Action Plan (Week 1-4):**
-- Week 1: Create constraints registry (10 technical constraints)
-- Week 2: Build operational glossary (15 terms)
-- Week 3: Establish evidence standards
-- Week 4: Add context to CLAUDE.md files
-
-**Outcome:** After 4 weeks, Context Design → Level 3. Unlocks Agent Orchestration next quarter.
-
----
-
-### Example 2: Growth-Stage Company (Transitioning → AI-Shaped)
-
-**Context:**
-- Team: 10 PMs, 50 engineers, 5 designers
-- AI Usage: Claude Projects for research, custom workflows emerging
-- Goal: Build defensible AI advantage before IPO
-
-**Assessment Results:**
-- Context Design: Level 3 (structured context, not comprehensive)
-- Agent Orchestration: Level 3 (some workflows, manual handoffs)
-- Outcome Acceleration: Level 2 (modest gains, not systematic)
-- Team-AI Facilitation: Level 3 (norms emerging, not codified)
-- Strategic Differentiation: Level 2 (new capabilities, but copyable)
-
-**Recommendation:** Focus on **Outcome Acceleration** (foundation is solid; now compress learning cycles).
-
-**Action Plan (Week 1-4):**
-- Week 1: Identify bottleneck (discovery cycles take 3 weeks)
-- Week 2: Design AI workflow to run overnight feasibility checks
-- Week 3: Pilot on 1 initiative (cut cycle to 5 days)
-- Week 4: Scale to 3 initiatives
-
-**Outcome:** Learning cycles 5x faster → strategic separation from competitors → Level 4 Outcome Acceleration + Level 3 Strategic Differentiation.
-
----
-
-### Example 3: Enterprise Company (AI-First, Scattered Usage)
-
-**Context:**
-- Team: 50 PMs, 300 engineers
-- AI Usage: Individual PMs use various tools, no consistency
-- Goal: Standardize AI usage, create cross-functional workflows
-
-**Assessment Results:**
-- Context Design: Level 2 (docs exist, not structured for AI)
-- Agent Orchestration: Level 1 (no shared workflows)
-- Outcome Acceleration: Level 1 (efficiency only)
-- Team-AI Facilitation: Level 1 (private usage, no norms)
-- Strategic Differentiation: Level 1 (no advantage)
-
-**Recommendation:** Focus on **Team-AI Facilitation** first (distributed team needs shared norms before building infrastructure).
-
-**Action Plan (Week 1-4):**
-- Week 1: Establish review norms (AI outputs are drafts)
-- Week 2: Set evidence standards (AI must cite sources)
-- Week 3: Define decision authority (AI recommends, leads decide)
-- Week 4: Pilot with 3 teams, gather feedback
-
-**Outcome:** Team-AI Facilitation → Level 3. Creates foundation for Context Design and Agent Orchestration next.
 
 ---
 

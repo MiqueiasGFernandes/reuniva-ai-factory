@@ -45,9 +45,7 @@ the way.
 **Also useful:** Who you can reach and how (direct, through partners, through support), the length
 of your sales cycle, what decisions are coming up, and where evidence currently goes.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill starts by asking how customer contact works
 today and what's in the way, then recommends the smallest rhythm that would work. It sizes the
@@ -214,35 +212,8 @@ where evidence is reviewed.
 
 ## Examples
 
-### Example A: SaaS, a small team with consequence trouble
+Consult [worked examples](examples/inline-examples.md) when a concrete scenario or sample output is useful. It includes Example A: SaaS, a small team with consequence trouble; Example B: Industrial, access through partners.
 
-**User:** "Team of 4 at Fieldlight. We run a research sprint every spring, then go quiet. We talk to
-customers sometimes but roadmap decisions don't change."
-
-**Agent (Q1):** → **3 (regularly, nothing changes).** **(Q2):** → **4 (consequence).**
-**Agent (Q3):** "Two of you could join, and CS can arrange about six contacts a month." → Level 2.
-
-**Recommendation:** *Level 2, because you have two people and a steady pool.* **Blocker:**
-consequence. Fix: tie every conversation to a roadmap decision. This month's question: "Does the
-route-rebuild pain justify the optimizer in Q3 planning?" Two conversations a week, PM plus an
-engineer rotating in; notes in one doc; a one-line "what we learned" in the Monday planning
-thread; evidence reviewed in the planning meeting where the decision is made. A lighter level would
-mean the engineer never hears a customer, so arguments stay second-hand.
-
-### Example B: Industrial, access through partners
-
-**User:** "We sell controllers through 8 partners and only reach plant engineers through them. Sales
-cycle is 8 months. A weekly slot won't work."
-
-**Agent (Q1):** → **2 (indirectly).** **(Q2):** → **1 (access).**
-**Agent (Q3):** "The PM and one application engineer; maybe 6-8 contacts a month, in clusters."
-
-**Recommendation:** *Level 1 with a captured rhythm, because contacts come in bursts.* Use
-commissioning visits and partner ride-alongs as the source (clusters of conversations), keep a
-warm pool of five plant engineers who've agreed to a call, and run a **weekly 20-minute evidence
-review** even in quiet weeks. Visible question: "Is downtime or program risk the bigger barrier?"
-tied to the tooling decision in March. A lighter level would leave you with second-hand partner
-reports, so ask partners to bring an engineer to one call a month.
 
 ---
 

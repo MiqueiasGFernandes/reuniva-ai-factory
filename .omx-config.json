@@ -6,9 +6,9 @@
     "explore": "gpt-6-luna"
   },
   "agentReasoning": {
-    "planner": "high",
-    "architect": "high",
-    "executor": "medium",
+    "planner": "medium",
+    "architect": "medium",
+    "executor": "low",
     "explore": "low"
   }
 }

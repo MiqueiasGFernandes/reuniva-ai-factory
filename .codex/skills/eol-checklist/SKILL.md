@@ -39,9 +39,7 @@ gate criteria between them. Both are correct; using the wrong one is the failure
 contract or regulatory obligations, and whether hardware, inventory, or channel partners are in
 play.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it
-covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks up to three questions — what's being
 sunset and at what scale, whether there's a replacement, and what hard deadlines exist — then picks

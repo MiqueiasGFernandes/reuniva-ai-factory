@@ -48,9 +48,7 @@ It connects the launch ([`launch-plan`](../launch-plan/SKILL.md)), the funnel
 steps and owners, time-to-value if you know it, and who touches the customer (sales, onboarding,
 support, partners).
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks what the customer is trying to get done
 and what "it worked" looks like to them, proposes an activation moment as a hypothesis, and marks

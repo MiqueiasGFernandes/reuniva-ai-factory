@@ -74,12 +74,6 @@ Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default 
 
 **Default entry mode:** Context dump · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
 
-It defines:
-- session heads-up + entry mode (Guided, Context dump, Best guess)
-- one-question turns with plain-language prompts
-- crediting inline invocation context so answered questions are skipped
-- interruption handling and pause/resume behavior
-
 For this skill specifically: the pasted message *is* the context dump. Ask clarifying questions only when sender or situation is genuinely unknown **and** it changes the read — at most 3, one at a time.
 
 ## Application

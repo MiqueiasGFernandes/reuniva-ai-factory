@@ -19,7 +19,7 @@ estimated_time: "15-20 min"
 
 ## Purpose
 
-Guide product managers through selecting the right **Proof of Life (PoL) probe** type (of 5 flavors) based on their hypothesis, risk, and available resources. Use this when you need to eliminate a specific risk or test a narrow hypothesis, but aren't sure which validation method to use. This interactive skill ensures you match the cheapest prototype to the harshest truth—not the prototype you're most comfortable building.
+Select the right Proof of Life (PoL) probe based on hypothesis, risk, and resources. Use this to match the validation method to the real learning goal, not tooling comfort.
 
 This is **not** a tool for deciding *if* you should validate (you should). It's a decision framework for choosing *how* to validate most effectively.
 
@@ -28,7 +28,7 @@ This is **not** a tool for deciding *if* you should validate (you should). It's 
 **Works best with:** The hypothesis you want to validate or the risk you want to eliminate.
 **Also useful:** Your resources (time, budget, engineering access), audience access, and what failure would cost.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The advisor opens by asking what you're trying to learn, then matches you to one of the 5 probe flavors.
 
@@ -88,14 +88,6 @@ Anything supplied with the invocation itself — text after the skill name, a pa
 Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
-
-It defines:
-- session heads-up + entry mode (Guided, Context dump, Best guess)
-- one-question turns with plain-language prompts
-- progress labels (for example, Context Qx/8 and Scoring Qx/5)
-- interruption handling and pause/resume behavior
-- numbered recommendations at decision points
-- quick-select numbered response options for regular questions (include `Other (specify)` when useful)
 
 This file defines the domain-specific assessment content. If there is a conflict, follow this file's domain logic.
 
@@ -352,90 +344,8 @@ Your hypothesis seems broad or tests multiple things at once. PoL probes work be
 
 ## Examples
 
-### Example 1: Choosing Task-Focused Test
+Consult [worked examples](examples/inline-examples.md) when a concrete scenario or sample output is useful. It includes Example 1: Choosing Task-Focused Test; Example 2: Choosing Feasibility Check; Example 3: Choosing Narrative Prototype (NOT Vibe-Coded); Example 4: Avoiding Prototype Theater.
 
-**User Context:**
-- **Hypothesis:** "Users can complete our checkout flow in under 3 minutes"
-- **Risk:** High cart abandonment on mobile
-- **Timeline:** 3 days
-- **Resources:** UsabilityHub account, 20 users from waitlist
-
-**Agent Reasoning:**
-- Core question: "Can users complete this job without friction?"
-- Risk is task completion (observable behavior), not technical feasibility
-- Timeline fits Task-Focused Test (2-5 days)
-
-**Recommendation:** Task-Focused Test using UsabilityHub
-- Method: Maze prototype testing with mobile users
-- Success criteria: 80%+ complete checkout in <3 minutes
-- Disposal: Delete prototype after analyzing heatmaps
-
----
-
-### Example 2: Choosing Feasibility Check
-
-**User Context:**
-- **Hypothesis:** "We can auto-tag support tickets using GPT-4 with <5% error rate"
-- **Risk:** Unknown if AI can handle industry-specific jargon
-- **Timeline:** 1 day
-- **Resources:** 100 past support tickets, ChatGPT API access
-
-**Agent Reasoning:**
-- Core question: "Can we build this?"
-- Risk is technical feasibility (AI capability), not user behavior
-- Timeline is short (1 day = spike territory)
-
-**Recommendation:** Feasibility Check using prompt engineering spike
-- Method: Run 100 tickets through GPT-4 prompt chain, measure error rate
-- Success criteria: <5% misclassified tickets
-- Disposal: Delete spike code after documenting findings
-
-**Outcome:** Error rate was 18%. Decided NOT to build feature. Saved 6 weeks of development.
-
----
-
-### Example 3: Choosing Narrative Prototype (NOT Vibe-Coded)
-
-**User Context:**
-- **Hypothesis:** "Enterprise buyers will understand our multi-tenant security model"
-- **Risk:** Complex technical concept needs explanation
-- **Timeline:** 2 days
-- **Resources:** Loom, 5 enterprise prospects
-
-**Agent Reasoning:**
-- Core question: "Does this workflow earn stakeholder buy-in?"
-- Risk is comprehension/alignment, not task completion
-- Building a functional prototype would over-invest (2 days = just explain it)
-
-**Recommendation:** Narrative Prototype using Loom walkthrough
-- Method: 5-minute Loom explaining security model with diagrams
-- Success criteria: 4/5 prospects say "I understand this" without follow-up questions
-- Disposal: Archive video after 5 sessions
-
-**Why NOT Vibe-Coded Probe:** You don't need users to interact with security settings—you need them to *understand* the concept. Narrative is cheaper and faster.
-
----
-
-### Example 4: Avoiding Prototype Theater
-
-**User Context:**
-- **Hypothesis:** "Executives will approve budget if we show a polished demo"
-- **Risk:** Internal politics
-- **Timeline:** 3 weeks
-- **Resources:** Full design team
-
-**Agent Response:**
-
-⚠️ **This is prototype theater, not a PoL probe.**
-
-You're testing internal politics, not user behavior or technical feasibility. PoL probes eliminate product risk, not organizational risk.
-
-**Recommendation:** Skip the prototype entirely. Instead:
-1. Use a **Narrative Prototype** (1-day Loom walkthrough) to explain the concept
-2. Test with **5 target users** (not executives) to validate the hypothesis
-3. Present user feedback to executives, not a polished demo
-
-If executives need a demo, build it *after* you've validated the hypothesis with real users.
 
 ---
 

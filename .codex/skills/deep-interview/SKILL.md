@@ -22,10 +22,6 @@ Deep Interview is an intent-first Socratic clarification loop before planning or
 - A complete PRD/plan already exists and execution should start
 </Do_Not_Use_When>
 
-<Why_This_Exists>
-Execution quality is usually bottlenecked by intent clarity, not just missing implementation detail. A single expansion pass often misses why the user wants a change, where the scope should stop, which tradeoffs are unacceptable, and which decisions still require user approval. This workflow applies Socratic pressure + quantitative ambiguity scoring so orchestration modes begin with an explicit, testable, intent-aligned spec.
-</Why_This_Exists>
-
 <Depth_Profiles>
 - **Quick (`--quick`)**: fast pre-PRD pass; target threshold `<= 0.30`; max rounds 5
 - **Standard (`--standard`, default)**: full requirement interview; target threshold `<= 0.20`; max rounds 12
@@ -212,87 +208,7 @@ Round {n} | Target: {weakest_dimension} | Ambiguity: {score}%
 - Read answers structurally from the primary `answers[]` array. For a normal single-round interview response, use `answers[0].answer` as the source of truth; the top-level `answer` field is a legacy single-question projection/fallback only.
 - For `single-answerable`, expect one decisive selection in the `value` field of `answers[0].answer` plus its selected-values metadata. For `multi-answerable`, treat the selected-values field inside `answers[0].answer` as the source of truth for all chosen constraints/non-goals and preserve the full set in the transcript/spec. In legacy single-question projections, this is equivalent to: For `multi-answerable`, treat `answer.selected_values` as the source of truth.
 
-Canonical bounded single-choice payload:
-
-```json
-{
-  "question": "Which execution lane should own this once the interview is complete?",
-  "type": "single-answerable",
-  "options": [
-    {
-      "label": "Plan first",
-      "value": "ralplan",
-      "description": "Need architecture and test-shape review before execution"
-    },
-    {
-      "label": "Execute directly",
-      "value": "autopilot",
-      "description": "Requirements are already explicit enough for planning plus execution"
-    },
-    {
-      "label": "Refine further",
-      "value": "refine",
-      "description": "Clarification is still needed before any handoff"
-    }
-  ],
-  "allow_other": false,
-  "other_label": "Other",
-  "source": "deep-interview"
-}
-```
-
-Canonical bounded multi-select payload:
-
-```json
-{
-  "question": "Which non-goals must stay out of scope for the first pass?",
-  "type": "multi-answerable",
-  "options": [
-    {
-      "label": "No UI redesign",
-      "value": "no-ui-redesign",
-      "description": "Keep layout and styling unchanged"
-    },
-    {
-      "label": "No new dependencies",
-      "value": "no-new-dependencies",
-      "description": "Work within the existing toolchain"
-    },
-    {
-      "label": "No API contract changes",
-      "value": "no-api-contract-changes",
-      "description": "Preserve external request and response shapes"
-    }
-  ],
-  "allow_other": false,
-  "other_label": "Other",
-  "source": "deep-interview"
-}
-```
-
-Canonical answer-shape reminders:
-
-```json
-{
-  "answer": {
-    "kind": "option",
-    "value": "ralplan",
-    "selected_labels": ["Plan first"],
-    "selected_values": ["ralplan"]
-  }
-}
-```
-
-```json
-{
-  "answer": {
-    "kind": "multi",
-    "value": ["no-new-dependencies", "no-api-contract-changes"],
-    "selected_labels": ["No new dependencies", "No API contract changes"],
-    "selected_values": ["no-new-dependencies", "no-api-contract-changes"]
-  }
-}
-```
+Payloads include `question`, `type`, `options` (each with `label`, `value`, `description`), `allow_other`, `other_label`, and `source: "deep-interview"`. For exact JSON and answer-shape illustrations, see [question examples](examples/question-payloads.md) as needed.
 
 ### 2c) Score ambiguity
 Score each weighted dimension in `[0.0, 1.0]` with justification + gap.
@@ -495,17 +411,9 @@ Recommend `$ultragoal` as the default durable goal-mode follow-up because it sup
 </Steps>
 
 <Tool_Usage>
-- Use `explore` for codebase fact gathering
-- Use `omx question` as the OMX-native structured user-input tool for each interview round when an attached tmux renderer is available
-- From attached-tmux Bash/tool paths, call it as `OMX_QUESTION_RETURN_PANE=$TMUX_PANE omx question ...` unless an explicit `%pane` return target is already known
-- If the current runtime is outside tmux and cannot render `omx question`, use native structured input when available; otherwise ask exactly one concise plain-text question and wait for the answer
-- After `omx question` returns JSON, prefer `answers[0].answer` / `answers[]`; use legacy `answer` only as a fallback for older records
-- Use `omx state write/read --input '<json>' --json` for resumable mode state through the sole-writer state operations path; the MCP state server is read-only and is not a fallback writer
-- If the interview cannot ask a required `omx question` round, persist the blocker as terminal state with `active: false` and `current_phase: "blocked"`; do not write a terminal blocked phase with `active: true`
-- Read/write context snapshots under `.omx/context/`
-- Read applicable repo docs/rules/context during preflight; write durable docs, glossary, ADR, or memory updates only when the user explicitly opts in and the content is public-safe
-- Record whether the oversized-context summary gate is not needed, pending, or satisfied before any scoring or handoff step
-- Save transcript/spec artifacts under `.omx/interviews/` and `.omx/specs/`
+- Follow Execution Policy and Phase 2b for `explore`, structured user input, answer parsing, and the CLI-only resumable state contract.
+- If the interview cannot ask a required `omx question` round, persist the blocker as terminal state with `active: false` and `current_phase: "blocked"`; do not write a terminal blocked phase with `active: true`.
+- Follow Phases 0 and 4 for context snapshots, opt-in/public-safe durable documentation, oversized-context summary status, and transcript/spec artifacts.
 </Tool_Usage>
 
 <Escalation_And_Stop_Conditions>
@@ -538,27 +446,7 @@ Recommend `$ultragoal` as the default durable goal-mode follow-up because it sup
 <Advanced>
 ## Suggested Config (optional)
 
-Deep-interview reads runtime defaults from the first existing config source in this order:
-
-1. Repository-local `.omx/config.toml`
-2. Repository-root `omx.toml`
-3. User-global `~/.omx/config.toml`
-
-This section is currently a deep-interview-specific runtime override surface, not a general replacement for Codex `config.toml` or `.omx-config.json` model/env routing.
-Malformed config files are ignored fail-soft so `$deep-interview` activation can continue with built-in defaults.
-Explicit `--quick`, `--standard`, or `--deep` invocation flags override `defaultProfile`.
-
-```toml
-[omx.deepInterview]
-defaultProfile = "standard"
-quickThreshold = 0.30
-standardThreshold = 0.20
-deepThreshold = 0.15
-quickMaxRounds = 5
-standardMaxRounds = 12
-deepMaxRounds = 20
-enableChallengeModes = true
-```
+For runtime default overrides and precedence, consult the [optional configuration reference](references/configuration.md) when configuring an interview.
 
 ## Resume
 

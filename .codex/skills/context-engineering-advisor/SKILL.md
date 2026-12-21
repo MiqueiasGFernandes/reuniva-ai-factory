@@ -18,7 +18,7 @@ estimated_time: "15-20 min"
 
 ## Purpose
 
-Guide product managers through diagnosing whether they're doing **context stuffing** (jamming volume without intent) or **context engineering** (shaping structure for attention). Use this to identify context boundaries, fix "Context Hoarding Disorder," and implement tactical practices like bounded domains, episodic retrieval, and the Research→Plan→Reset→Implement cycle.
+Diagnose context stuffing vs. context engineering. Use when an AI workflow feels bloated, brittle, or hard to steer reliably.
 
 **Key Distinction:** Context stuffing assumes volume = quality ("paste the entire PRD"). Context engineering treats AI attention as a scarce resource and allocates it deliberately.
 
@@ -29,7 +29,7 @@ This is not about prompt writing—it's about **designing the information archit
 **Works best with:** A description of the AI workflow, agent, or prompt setup that feels bloated, brittle, or hard to steer.
 **Also useful:** What you've already stuffed into context (docs, transcripts, schemas) and where outputs go wrong.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The advisor opens by asking what you're feeding the model today and what breaks.
 
@@ -179,14 +179,6 @@ Ask these to identify context stuffing:
 Use [`workshop-facilitation`](../workshop-facilitation/SKILL.md) as the default interaction protocol for this skill.
 
 **Default entry mode:** Guided · set in `pm-skills.config.yaml` (library-wide default or a per-skill override); the user's own choice in the session always wins. On the first turn, offer all three modes, then open in the default without waiting for a pick: Guided asks the first question, Context dump invites the paste, Best guess asks for a one-sentence minimum and drafts with every assumption labeled.
-
-It defines:
-- session heads-up + entry mode (Guided, Context dump, Best guess)
-- one-question turns with plain-language prompts
-- progress labels (for example, Context Qx/8 and Scoring Qx/5)
-- interruption handling and pause/resume behavior
-- numbered recommendations at decision points
-- quick-select numbered response options for regular questions (include `Other (specify)` when useful)
 
 This file defines the domain-specific assessment content. If there is a conflict, follow this file's domain logic.
 
@@ -624,87 +616,8 @@ Would you like me to:
 
 ## Examples
 
-### Example 1: Solo PM Context Stuffing → Engineering
+Consult [worked examples](examples/inline-examples.md) when a concrete scenario or sample output is useful. It includes Example 1: Solo PM Context Stuffing → Engineering; Example 2: Growth-Stage Team with Agent Chains; Example 3: Enterprise with RAG but No Context Engineering.
 
-**Context:**
-- Solo PM at early-stage startup
-- Using Claude Projects for PRD writing
-- Pasting entire PRDs (20 pages) + all user interviews (50 transcripts) every time
-- Getting vague, inconsistent responses
-
-**Assessment:**
-- Symptoms: Hedged responses, normalized retries (4+ symptoms)
-- Q1 (Decision): "I just want AI to understand my product" (no specific decision)
-- Q2 (Persist/Retrieve): Persisting everything (no retrieval strategy)
-- Q3 (Ownership): No formal owner (solo PM, ad-hoc)
-- Q4 (Failure): Can't identify concrete failures for most context
-- Q5 (Structure): Avoiding constraint documentation
-
-**Diagnosis:** Active Context Hoarding Disorder
-
-**Intervention:**
-1. **Immediate:** Delete all context that fails Q4 test → keeps 20% of original
-2. **Week 1:** Build constraints registry (10 technical constraints, 5 strategic)
-3. **Week 2:** Create operational glossary (25 terms)
-4. **Week 3:** Implement Research→Plan→Reset→Implement for next PRD
-
-**Outcome:** Token usage down 70%, output quality up significantly, responses crisp and actionable.
-
----
-
-### Example 2: Growth-Stage Team with Agent Chains
-
-**Context:**
-- Product team with 5 PMs
-- Custom AI agents for discovery synthesis
-- Agent A (research) → Agent B (synthesis) → Agent C (recommendations)
-- Each agent passes full context to next → context window explodes to 100k+ tokens
-
-**Assessment:**
-- Symptoms: Escalating token costs, inconsistent outputs (3 symptoms)
-- Q1 (Decision): Each agent has clear decision, but passes unnecessary context
-- Q2 (Persist/Retrieve): Mixing persistent and episodic without strategy
-- Q3 (Ownership): No explicit owner; each PM adds context
-- Q4 (Failure): Agents pass "just in case" context with no falsifiable failure
-- Q5 (Structure): Missing Context Manifest
-
-**Diagnosis:** Agent orchestration without boundaries
-
-**Intervention:**
-1. **Immediate:** Define bounded context per agent (Agent A outputs only 2-page synthesis to Agent B, not full research)
-2. **Week 1:** Assign context boundary owner (Lead PM)
-3. **Week 2:** Create Context Manifest (what persists, what's retrieved, what's excluded)
-4. **Week 3:** Implement Research→Plan→Reset→Implement between Agent B and Agent C
-
-**Outcome:** Token usage down 60%, agent chain reliability up, costs reduced by 50%.
-
----
-
-### Example 3: Enterprise with RAG but No Context Engineering
-
-**Context:**
-- Large enterprise with vector database RAG system
-- "Stuff the whole knowledge base" approach (10,000+ documents)
-- Retrieval returns 50+ chunks per query → floods context window
-- Accuracy declining as knowledge base grows
-
-**Assessment:**
-- Symptoms: Vague responses despite "complete knowledge," normalized retries (2 symptoms)
-- Q1 (Decision): Decisions clear, but retrieval has no intent (returns everything)
-- Q2 (Persist/Retrieve): Good instinct to retrieve, but no filtering
-- Q3 (Ownership): Engineering owns RAG, Product doesn't own context boundaries
-- Q4 (Failure): Can't identify why 50 chunks needed vs. 5
-- Q5 (Structure): Knowledge base has no structure (flat documents, no metadata)
-
-**Diagnosis:** Retrieval without intent (RAG as context stuffing)
-
-**Intervention:**
-1. **Immediate:** Limit retrieval to top 5 chunks per query (down from 50)
-2. **Week 1:** Implement Contextual Retrieval (Anthropic) — prepend explanatory context to each chunk during indexing
-3. **Week 2:** Add metadata to documents (category, recency, authority)
-4. **Week 3:** Product team defines retrieval intent per query type (discovery = customer insights, feasibility = technical constraints)
-
-**Outcome:** Accuracy up 35% (from Anthropic benchmark), latency down 60%, token usage down 80%.
 
 ---
 

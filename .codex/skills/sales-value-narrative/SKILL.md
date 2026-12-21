@@ -44,9 +44,7 @@ alternative you most often lose to, which is often "do nothing."
 **Also useful:** The message house, win/loss notes, the objections reps hear (from reps, not from
 the product team), proof you hold, and pricing and packaging.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks who buys and what usually beats you, then
 drafts the narrative as labeled hypotheses with every proof point and number left as a

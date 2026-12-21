@@ -5,7 +5,7 @@ description: "[OMX] Diagnose and fix oh-my-codex installation issues"
 
 # OMX Doctor
 
-Use this task card to diagnose installation/discovery problems. Shared safety, lifecycle, hook, team, autonomy, and cancellation rules live in `templates/AGENTS.md`. `~/.codex` means `${CODEX_HOME:-~/.codex}` when `CODEX_HOME` is set.
+Use this task card to diagnose installation/discovery problems. Shared safety, lifecycle, hook, team, autonomy, and cancellation rules live in [AGENTS.md](../../../AGENTS.md). `~/.codex` means `${CODEX_HOME:-~/.codex}` when `CODEX_HOME` is set.
 
 ## Run diagnostics
 

@@ -18,7 +18,7 @@ estimated_time: "20-30 min"
 
 
 ## Purpose
-Systematically explore what customers are trying to accomplish (functional, social, emotional jobs), the pains they experience, and the gains they seek. Use this framework to uncover unmet needs, validate product ideas, and ensure your solution addresses real motivations—not just surface-level feature requests.
+Uncover customer jobs, pains, and gains in a structured JTBD format. Use when clarifying unmet needs, repositioning a product, or improving discovery and messaging.
 
 This is not a survey—it's a structured lens for understanding *why* customers "hire" your product and what would make them "fire" it.
 
@@ -27,7 +27,7 @@ This is not a survey—it's a structured lens for understanding *why* customers 
 **Works best with:** The customer segment (or product whose customers) you're analyzing.
 **Also useful:** Interview notes, support tickets, or research to mine for jobs, pains, and gains; the situation or trigger you care about.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks who the customer is and what progress they're trying to make before structuring the JTBD breakdown.
 

@@ -48,9 +48,7 @@ self-serve with sales assist).
 **Also useful:** Win/loss notes, where deals stall, the current list of sales assets, partner
 agreements, and any customer-journey work you've done.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks how deals really progress and where they
 stall, drafts the journey as a hypothesis for you to check against win/loss evidence, and leaves

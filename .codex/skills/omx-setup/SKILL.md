@@ -5,7 +5,7 @@ description: "[OMX] Setup and configure oh-my-codex using current CLI behavior"
 
 # OMX Setup
 
-Use this task card to install or refresh OMX for the current project and/or user scope. Shared safety, lifecycle, hook, team, autonomy, and cancellation rules live in `templates/AGENTS.md`. Do not infer new CLI behavior from this card; the implementation is authoritative.
+Use this task card to install or refresh OMX for the current project and/or user scope. Shared safety, lifecycle, hook, team, autonomy, and cancellation rules live in [AGENTS.md](../../../AGENTS.md). Do not infer new CLI behavior from this card; the implementation is authoritative.
 
 ## Command and alternatives
 

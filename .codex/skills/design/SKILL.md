@@ -7,7 +7,7 @@ description: "[OMX] Canonical repo-local DESIGN.md workflow for product, UI/UX, 
 
 Use `$design` to discover product and UI evidence, close only design-critical context gaps, and create or refresh the repository’s durable `DESIGN.md` contract. It is a maintained design brief, not a pixel-matching loop or one-off critique.
 
-Shared operating, delegation, state, hook, team, cancellation, and verification invariants live in [`templates/AGENTS.md`](../../templates/AGENTS.md). Follow that source instead of duplicating its rules here.
+Shared operating, delegation, state, hook, team, cancellation, and verification invariants live in [AGENTS.md](../../../AGENTS.md). Follow that source instead of duplicating its rules here.
 
 ## Use when
 

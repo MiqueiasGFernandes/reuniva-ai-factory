@@ -47,9 +47,7 @@ season, a budget year).
 (direct, partners, distributors, marketplaces), the last launch's lessons learned, and who will
 make the go/no-go call.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill opens by asking what is launching and what
 fixes the date, proposes a tier from your answers, and builds from there. Anything you can't supply

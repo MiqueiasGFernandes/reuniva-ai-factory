@@ -6,7 +6,7 @@ description: "[OMX] Run an anti-slop cleanup/refactor/deslop workflow"
 # AI Slop Cleaner Task Card
 
 Use this bounded helper for cleanup/refactor/deslop work, not as a competing top-level
-workflow. Shared operating invariants live in `templates/AGENTS.md`; this card defines
+workflow. Shared operating invariants live in [AGENTS.md](../../../AGENTS.md); this card defines
 scope, smell taxonomy, passes, and evidence.
 
 ## When to use and inputs

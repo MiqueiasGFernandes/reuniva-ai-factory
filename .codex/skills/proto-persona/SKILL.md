@@ -18,7 +18,7 @@ estimated_time: "15-25 min"
 
 
 ## Purpose
-Create an initial, assumption-based persona profile that synthesizes available user research, market data, and stakeholder knowledge into a working hypothesis about your target user. Use this to align teams early in product development, guide initial design decisions, and identify gaps in understanding that require validation through research.
+Create a proto-persona from current research, market signals, and team knowledge. Use when you need a working customer profile before deeper validation.
 
 This is not a validated persona—it's a "proto" (prototype) persona that evolves as you learn more. Think of it as a structured placeholder that prevents design-by-committee while acknowledging you don't have all the answers yet.
 
@@ -27,7 +27,7 @@ This is not a validated persona—it's a "proto" (prototype) persona that evolve
 **Works best with:** The target user or segment you need a working profile for.
 **Also useful:** Whatever signal exists — support themes, sales anecdotes, analytics, prior research — plus the decision the persona will guide.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks who you think the user is and what you already know, then structures it and flags the assumptions needing validation.
 

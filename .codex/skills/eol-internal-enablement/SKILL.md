@@ -38,9 +38,7 @@ is a prerequisite for announcing, not a follow-up task.
 **Also useful:** The objections you expect, which accounts are at risk, what continues versus what
 stops, and whether channel partners are in the picture.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it
-covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks up to three questions — what's being sunset
 and what replaces it, the dates for stopping sale/support/service, and the top objections you expect

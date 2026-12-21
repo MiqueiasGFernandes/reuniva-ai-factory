@@ -32,7 +32,7 @@ This is not a memorize-and-recite script. It is a reasoning scaffold that preven
 **Works best with:** The interview prompt you're practicing (e.g., 'How would you improve X?', 'Design a product for Y').
 **Also useful:** The company/role you're interviewing for and how much time the answer gets.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks for the prompt, then walks the reasoning scaffold with you out loud.
 

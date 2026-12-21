@@ -45,9 +45,7 @@ before it launches, and a launch can sit on one release.
 **Also useful:** The test results, the rollout plan, the monitoring in place, the rollback method,
 and who is on call or in support.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks what's shipping and how bad a failure
 would be, picks a level, and builds the check from your answers. Anything unknown becomes a labeled

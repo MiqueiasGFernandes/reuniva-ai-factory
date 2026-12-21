@@ -18,7 +18,7 @@ estimated_time: "10-15 min"
 
 
 ## Purpose
-Create a Geoffrey Moore-style positioning statement that clearly articulates who your product serves, what need it addresses, how it's categorized, what benefit it delivers, and how it differs from alternatives. Use this when you need to align stakeholders on product strategy, guide messaging, or test if your value proposition is crisp and defensible.
+Create a Geoffrey Moore-style positioning statement. Use when clarifying who you serve, what problem you solve, your category, and why you're different from alternatives.
 
 This is not a tagline or elevator pitch—it's a strategic clarity tool that forces you to make hard choices about target, need, and differentiation.
 
@@ -27,7 +27,7 @@ This is not a tagline or elevator pitch—it's a strategic clarity tool that for
 **Works best with:** The product and its target customer.
 **Also useful:** The unmet need, product category, primary benefit, and nearest alternative — the skill drafts from what you give and asks only for what's missing.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill asks for product and target customer first, then works through the Moore template slots.
 

@@ -18,7 +18,7 @@ estimated_time: "10-15 min"
 
 ## Purpose
 
-Defines the two-axis mental model that distinguishes Director-level thinking from PM thinking: **Altitude** (how wide you zoom out) and **Horizon** (how far ahead you look). Use this to understand what actually changes in the transition, diagnose which transition zone is creating friction, and apply the Cascading Context Map when organizational direction is vague or absent.
+Understand the PM-to-Director transition through altitude and horizon thinking. Use when diagnosing scope, time-horizon, or leadership-level gaps.
 
 This is not a seniority hierarchy. A PM operating at the right altitude for their role is doing excellent work. A Director operating at PM altitude is leaving their actual job undone.
 
@@ -27,7 +27,7 @@ This is not a seniority hierarchy. A PM operating at the right altitude for thei
 **Nothing required** — this is a reference framework you can read start to finish.
 **Also useful:** Your current situation (role, the transition friction you're feeling, a decision you're weighing). With that, the framework can be applied directly to diagnose which transition zone you're in.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** Read it as a mental model; pair it with `director-readiness-advisor` for guided coaching.
 
@@ -173,39 +173,8 @@ One page is better than ten. The goal is clarity, not comprehensiveness.
 
 See `examples/sample.md` for a full worked scenario with a completed Cascading Context Map and anti-pattern contrast.
 
-### Good: Director Creates Clarity from a Vague Company Priority
+Consult [worked examples](examples/inline-examples.md) when a concrete scenario or sample output is useful. It includes Good: Director Creates Clarity from a Vague Company Priority; Bad: Hero Syndrome in Action; Good: Shifting from Waiter to Operator.
 
-**Situation:** CEO announces at QBR: "We're doubling down on enterprise." Three PMs ask their Director: "What does that mean for our roadmaps?"
-
-**PM response (wrong altitude):** "Let's add enterprise features to our sprint backlogs."
-
-**Director response (right altitude):** Runs a Cascading Context Map. Translates: "Enterprise means larger deal sizes, longer sales cycles, and more integration requirements. For our portfolio: Product A owns the admin controls story, Product B owns the API documentation story, Product C owns the security certification story. Here's what changes in Q3 planning and what doesn't."
-
-**Why it works:** Director didn't wait for more clarity. They created it from available signal.
-
----
-
-### Bad: Hero Syndrome in Action
-
-**Situation:** A PM on the team is struggling with a difficult stakeholder relationship.
-
-**Director response (wrong):** "Let me just talk to that stakeholder directly — I'll get it sorted out."
-
-**Director response (right):** "Walk me through what you've tried. Let's figure out where it broke down and what you'll do differently."
-
-**Why it matters:** The first response solves the problem and creates dependency. The second response grows the PM. Directors who rescue too often build teams that can't function without them.
-
----
-
-### Good: Shifting from Waiter to Operator
-
-**Situation:** A high-performing PM insists on documenting requirements in a different format from the rest of the team because "my stakeholders prefer it."
-
-**Director response (wrong):** "That's fine, she's our best PM — if it works for her team, let it go."
-
-**Director response (right):** "Joe is crushing it individually. But when marketing tries to synthesize across all three PMs' work, they can't. Shared process isn't bureaucracy — it's what makes the system legible to everyone outside it."
-
-**Why it matters:** Protecting high-performer exceptions creates invisible coordination costs. The Restaurant Operator's job is the system, not the star waiter.
 
 ---
 

@@ -43,9 +43,7 @@ decided, mid-plan, or already announced and struggling.
 **Also useful:** Scale (customers, revenue, contracts), whether a replacement exists, and who
 already knows.
 
-Anything supplied with the invocation itself — text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line — counts as answers already given. Use it and skip whatever it
-covers; don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The process opens by establishing what's being retired
 and where you are in it, then routes you to the right phase. If you're mid-sunset and something is

@@ -46,9 +46,7 @@ closer to what people actually said, the better.
 **Also useful:** The research question you started with, who you spoke to (role, segment, how
 recruited), and any hypotheses you held going in, so they can be checked rather than confirmed.
 
-Anything supplied with the invocation itself (text after the skill name, a pasted context dump, or
-an appended `ARGUMENTS:` line) counts as answers already given. Use it and skip whatever it covers;
-don't re-ask.
+Use invocation text, pasted context, and `ARGUMENTS:` as answers; skip covered questions.
 
 **Arriving empty-handed? That works too.** The skill opens by asking what you're trying to learn
 and what you have, tells you which of your material is usable as-is, and works from whatever you

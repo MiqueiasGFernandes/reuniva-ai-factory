@@ -8,7 +8,7 @@ argument-hint: "<command> [args]"
 
 Manage local `SKILL.md` files with `/skill` commands. Shared execution, delegation,
 state, hook, team, cancellation, verification, and escalation invariants live in
-`templates/AGENTS.md`; follow that contract instead of repeating it here.
+[AGENTS.md](../../../AGENTS.md); follow that contract instead of repeating it here.
 
 <Purpose>
 Create, inspect, validate, update, and organize user- or project-scoped skills.
