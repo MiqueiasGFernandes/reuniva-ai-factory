@@ -32,7 +32,13 @@ omx --version
 python3 scripts/sync_shared_knowledge.py
 ```
 
-Abra uma sessão do Codex na raiz deste harness. As instruções em `AGENTS.md` orientam a seleção dos documentos, skills e agentes. Para comandos de desenvolvimento, testes e Spec Kit, use o checkout da API, conforme o fluxo selecionado.
+### Executar o Autopilot para uma Issue da API
+
+Na primeira configuração do OMX neste checkout, execute `omx setup --scope project --no-merge-agents` na raiz do factory para instalar os hooks e os agentes locais. Abra a sessão com `./scripts/omx-reuniva` e envie, por exemplo, `$autopilot Execute a Issue #6 da reuniva-api`. O script também pode ser chamado pelo caminho absoluto a partir de um checkout da API.
+
+Mantenha a sessão líder, os comandos `omx` e os artefatos de orquestração na raiz do factory. O [feature-harness](.codex/skills/feature-harness/SKILL.md) direciona o Git, o Spec Kit, os testes e as alterações de código ao checkout da Issue. O Autopilot usa os hooks, as funções nativas e as ferramentas de objetivos do Codex na sessão lançada pelo OMX.
+
+Se `omx doctor` indicar um ponteiro de sessão obsoleto, rode `omx session pointer recover --json` na raiz do factory antes de iniciar uma nova sessão. O comando verifica o dono do ponteiro e preserva os artefatos da sessão anterior.
 
 ## Como usar as skills
 

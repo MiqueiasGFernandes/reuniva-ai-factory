@@ -7,7 +7,7 @@ description: Executa uma Issue da Reuniva do backlog à entrega verificada, usan
 
 Use quando o usuário pedir execução ponta a ponta de uma Issue da Reuniva. Este harness é um ponto de entrada de fluxo, não substitui o OMX. Preserve os fluxos supervisionados OMX invocados pelo usuário, incluindo `$autopilot` (`$deep-interview -> $ralplan -> $ultragoal`), e use roteamento de função OMX para tarefas delimitadas de implementação, análise, revisão e verificação quando isso trouxer benefício. Não contorne gates ou transforme etapas supervisionadas em sugestões.
 
-Trabalhe em uma Issue por vez. Consulte `repositories.yml` na raiz do harness para localizar a API em `./worktrees/reuniva-api`. Execute comandos de Spec Kit, npm, Git, gh e validação dentro do checkout/worktree da API, nunca na raiz do harness. Se a Issue já tiver worktree, use aquele diretório como raiz do projeto e resolva os caminhos relativos a partir dele. Registre Issue, branch, etapa, PR, SHA e evidências nos artefatos existentes ou na descrição do PR. Ao retomar, confira o estado remoto e continue da primeira etapa pendente.
+Trabalhe em uma Issue por vez. Em uma sessão OMX iniciada no factory, mantenha os comandos `omx`, o estado da sessão, os planos OMX e o ledger na raiz do factory. Consulte `repositories.yml` para localizar a API em `./worktrees/reuniva-api`. Use o checkout ou a worktree da Issue como diretório de trabalho dos comandos de Spec Kit, npm, Git, gh e validação. Passe seu caminho absoluto aos subagentes, junto das instruções locais da API. Registre Issue, branch, etapa, PR, SHA e evidências nos artefatos existentes ou na descrição do PR. Ao retomar, confira o estado remoto e continue da primeira etapa pendente.
 
 ## Seleção da Issue e checkout da API
 
@@ -17,7 +17,9 @@ Trabalhe em uma Issue por vez. Consulte `repositories.yml` na raiz do harness pa
 
 ## Spec Driven Development
 
-Carregue somente a skill `.codex/skills/speckit-*/SKILL.md` necessária em cada etapa, executando-a com a raiz do projeto definida para o checkout da API. Se o mecanismo de skills da sessão não reconhecer essas skills importadas, leia e siga o `SKILL.md` correspondente manualmente, executando seus comandos e scripts no checkout da API. Não execute comandos Spec Kit a partir da raiz do harness.
+Em cada etapa, leia a skill correspondente em `.agents/skills/speckit-*/SKILL.md` no checkout ativo da API, mesmo quando a sessão do factory oferecer uma skill homônima. Execute seus comandos e scripts na API. Quando a sessão não listar a skill local, siga o arquivo diretamente na mesma sessão.
+
+Sob Autopilot, use a Issue, os esclarecimentos e as specs existentes como entrada do Deep Interview. Use os artefatos de planejamento do Spec Kit como evidência no Ralplan. Registre a aprovação e o handoff pelo fluxo OMX e execute as tarefas da API na fase Ultragoal, com a delegação e a verificação exigidas por essa fase.
 
 Passe descrição e critérios originais da Issue a `$speckit-specify`. Retome artefatos existentes somente após confirmar que correspondem ao escopo atual. A aprovação de spec e plano nesta entrega se baseia em evidências, com revisão humana quando uma decisão material exigir autoridade. Preserve gates explícitos da Issue e decisões já registradas. O workflow interativo do Spec Kit continua disponível para execução manual.
 
